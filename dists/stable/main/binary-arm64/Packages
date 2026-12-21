@@ -161,3 +161,25 @@ Description: Local observability for AI-assisted dev workflows: watch your codin
  Licensed under either of [Apache License 2.0](LICENSE-APACHE) or
  [MIT license](LICENSE-MIT) at your option.
 
+Package: encordia
+Architecture: arm64
+Version: 1.3.1
+Priority: optional
+Section: utils
+Maintainer: grousseldev <grousseldev@users.noreply.github.com>
+Installed-Size: 24641
+Depends: libc6 (>= 2.35)
+Recommends: git
+Filename: pool/main/e/encordia/encordia_1.3.1_arm64.deb
+Size: 6221620
+MD5sum: 089b86a5fadde674448fc18073fd9d94
+SHA1: 683b10240129a9e1158b441b3dee2cddf3c441d0
+SHA256: 53d00f0c37dd1e26cc416d2ac9ac34b51756e724e10537ff264a60ce6af8b41d
+SHA512: 464fa4f82f579ba78a7b5dc48ceb03f1dbf92735cafd76b5b6efe303cf335a9a14fb4c1846706478ec0f0ad9d0fe375ea5e6b6b8dfc39b4bf9e4b74f722303dc
+Homepage: https://github.com/grousseldev/encordia
+Description: Local observability for AI-assisted dev workflows: watch your coding agents and
+ subagents as a live graph.
+ Encordia reads the sessions of AI coding agents (Claude Code, oh-my-pi,
+ OpenCode, Copilot CLI), shows them as a live graph and runs Workflows over
+ them.
+
